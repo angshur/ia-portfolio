@@ -1,0 +1,44 @@
+<svg viewBox="0 0 720 360" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Databricks — Spark Structured Streaming for Sub-Second Attribution (2025)</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2 2L8 5L2 8" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <rect width="720" height="360" fill="#fafaf8"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#0f0f0f">Databricks — Spark Structured Streaming (2025)</text>
+  <text x="360" y="48" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b7280">Sub-second ad attribution · unified batch + streaming · announced summer 2025</text>
+
+  <!-- Before: Two systems -->
+  <text x="160" y="80" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" letter-spacing="0.08em" fill="#dc2626">BEFORE — Two Systems</text>
+
+  <rect x="40" y="92" width="140" height="56" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="110" y="114" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#92400e">Spark (Databricks)</text>
+  <text x="110" y="130" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">Batch processing</text>
+  <text x="110" y="144" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">ML training, governance</text>
+
+  <rect x="200" y="92" width="140" height="56" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="270" y="114" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#92400e">Apache Flink</text>
+  <text x="270" y="130" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">Sub-second streaming</text>
+  <text x="270" y="144" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">Separate cluster to manage</text>
+
+  <!-- After: One system -->
+  <text x="540" y="80" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" letter-spacing="0.08em" fill="#059669">AFTER — Unified</text>
+
+  <rect x="400" y="80" width="280" height="80" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="540" y="106" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#5b21b6">Spark Structured Streaming</text>
+  <text x="540" y="122" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#7c3aed">Real-Time Mode (Summer 2025)</text>
+  <text x="540" y="138" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#7c3aed">Batch + streaming + governance — one system</text>
+  <text x="540" y="153" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#7c3aed">Sub-second attribution · no separate Flink cluster</text>
+
+  <!-- Snowflake relevance -->
+  <rect x="40" y="196" width="640" height="64" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="360" y="218" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#92400e">SNOWFLAKE ADJACENCY</text>
+  <text x="360" y="236" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#3a3a3a">This is Databricks' direct play into Snowflake's space. For customers evaluating both:</text>
+  <text x="360" y="252" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#3a3a3a">"Databricks can now do sub-second streaming without Flink" changes the build-vs-buy calculus.</text>
+
+  <!-- Watch this space -->
+  <rect x="40" y="294" width="640" height="36" rx="8" fill="#f5f4f0" stroke="#e5e4e0" stroke-width="1"/>
+  <text x="360" y="310" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#6b7280">STATUS</text>
+  <text x="360" y="324" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#3a3a3a">Watch this space — if it proves out at scale, it collapses the Spark vs. Flink decision for many customers</text>
+</svg>

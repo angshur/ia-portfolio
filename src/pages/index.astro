@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import cases from '../data/cases.json';
+
+const featured = cases.filter(c => c.starred).slice(0, 3);
+---
+
+<Base title="Angshuman Rudra — Adtech Architecture Case Studies">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px;">
+
+    <section style="padding: 72px 0 80px; max-width: 760px;">
+      <p style="font-size: 13px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: #8c6d2f; margin-bottom: 20px;">
+        Industry Architect · Adtech & Data Infrastructure
+      </p>
+      <h1 style="font-size: clamp(2rem, 5vw, 3.25rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.03em; color: #0f0f0f; margin-bottom: 28px;">
+        Thirty adtech case studies.<br />One practitioner's read on each.
+      </h1>
+      <div style="font-size: 1.0625rem; line-height: 1.75; color: #3a3a3a; max-width: 640px; display: flex; flex-direction: column; gap: 14px;">
+        <p>
+          I've spent two decades designing data systems at scale — from backend engineering through data platform architecture to leading AI product. These case studies cover the real architectural decisions behind adtech's hardest problems: why a team chose ClickHouse over Snowflake for sub-second OLAP, how Druid and Pinot handle streaming ingestion differently, where Databricks wins and where it doesn't.
+        </p>
+        <p>
+          This isn't survey content. It's what I actually think, informed by having made — and watched others make — these choices under real constraints.
+        </p>
+      </div>
+      <div style="margin-top: 40px; display: flex; gap: 16px; flex-wrap: wrap; align-items: center;">
+        <a
+          href="/cases"
+          style="display: inline-flex; align-items: center; gap: 8px; background: #534ab7; color: #fff; font-size: 15px; font-weight: 500; padding: 12px 24px; border-radius: 6px; text-decoration: none; transition: background 150ms ease;"
+          onmouseover="this.style.background='#4339a3'"
+          onmouseout="this.style.background='#534ab7'"
+        >
+          Browse all 30 cases <span aria-hidden="true">→</span>
+        </a>
+        <a
+          href="/about"
+          style="font-size: 14px; color: #534ab7; text-decoration: none; opacity: 0.8;"
+          onmouseover="this.style.opacity='1'"
+          onmouseout="this.style.opacity='0.8'"
+        >
+          About this project
+        </a>
+      </div>
+    </section>
+
+    <hr style="border: none; border-top: 1px solid #e5e4e0; margin-bottom: 64px;" />
+
+    <section style="margin-bottom: 80px;">
+      <div style="display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 32px; flex-wrap: wrap; gap: 12px;">
+        <h2 style="font-size: 1.125rem; font-weight: 600; letter-spacing: -0.01em; color: #0f0f0f;">Featured cases</h2>
+        <a href="/cases" style="font-size: 13px; color: #534ab7; text-decoration: none; opacity: 0.8;"
+          onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'">View all 30 →</a>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 20px;">
+        {featured.map((c) => (
+          <a
+            href={`/cases/${c.slug}`}
+            style="display: block; text-decoration: none; color: inherit; border: 1px solid #e5e4e0; border-radius: 8px; padding: 28px; background: #fff; transition: border-color 150ms ease;"
+            onmouseover="this.style.borderColor='#534ab7'"
+            onmouseout="this.style.borderColor='#e5e4e0'"
+          >
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 12px; gap: 12px;">
+              <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #8c6d2f;">{c.company}</span>
+              <span style="font-size: 11px; font-weight: 500; background: #f0eeff; color: #534ab7; padding: 3px 10px; border-radius: 99px; white-space: nowrap; flex-shrink: 0;">{c.technology}</span>
+            </div>
+            <h3 style="font-size: 16px; font-weight: 600; line-height: 1.4; letter-spacing: -0.01em; color: #0f0f0f; margin-bottom: 10px;">{c.title}</h3>
+            <p style="font-size: 14px; line-height: 1.6; color: #5a5a5a; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">{c.summary}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section style="max-width: 680px; margin-bottom: 32px; padding: 36px; background: #f5f4f0; border-radius: 8px; border: 1px solid #e5e4e0;">
+      <h2 style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #8c6d2f; margin-bottom: 16px;">About this site</h2>
+      <p style="font-size: 15px; line-height: 1.75; color: #3a3a3a;">
+        This is a working document, not a polished presentation. Thirty adtech companies, each with a real architectural story — streaming OLAP trade-offs, Snowflake vs. ClickHouse cost curves, clean room implementations, MMM revival patterns. I read the case material, applied twenty years of systems context, and wrote down what I actually think. The "my angle" section on each case is the part worth reading. The rest is scaffolding.
+      </p>
+    </section>
+
+  </div>
+</Base>

@@ -1,0 +1,62 @@
+<svg viewBox="0 0 720 460" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Reddit — Ad Budget Pacing in 30ms</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2 2L8 5L2 8" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <rect width="720" height="460" fill="#fafaf8"/>
+
+  <!-- Title -->
+  <text x="360" y="32" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#0f0f0f">Reddit — Ad Budget Pacing in 30ms</text>
+  <text x="360" y="50" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6b7280">Apache Druid: 100% accuracy even during Kafka/Flink outages</text>
+
+  <!-- Ad Request (top) -->
+  <rect x="260" y="68" width="200" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="360" y="88" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1e40af">Ad Serving Request</text>
+  <text x="360" y="104" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#2563eb">Decide which ad to serve — SLA: 30ms</text>
+
+  <!-- Split into two data sources -->
+  <line x1="320" y1="116" x2="200" y2="172" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="400" y1="116" x2="520" y2="172" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Historical data (Druid) -->
+  <rect x="80" y="172" width="220" height="56" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="190" y="195" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#92400e">Historical Campaign Data</text>
+  <text x="190" y="211" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#b45309">Budget caps, spend history,</text>
+  <text x="190" y="223" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#b45309">campaign config (in Druid)</text>
+
+  <!-- Real-time stream -->
+  <rect x="420" y="172" width="220" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="530" y="195" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1e40af">Real-Time User Activity</text>
+  <text x="530" y="211" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#2563eb">Live event stream via Kafka</text>
+  <text x="530" y="223" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#2563eb">Current session signals</text>
+
+  <!-- Arrows to Druid -->
+  <line x1="190" y1="228" x2="300" y2="284" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="530" y1="228" x2="420" y2="284" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Apache Druid (center) -->
+  <rect x="240" y="284" width="240" height="60" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="360" y="308" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#5b21b6">Apache Druid</text>
+  <text x="360" y="324" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#7c3aed">Sub-second OLAP joins historical + real-time</text>
+  <text x="360" y="338" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#7c3aed">Global budget counter — shared state</text>
+
+  <!-- Fault tolerance note -->
+  <rect x="540" y="290" width="160" height="36" rx="6" fill="#f5f4f0" stroke="#d9d8d4" stroke-width="1"/>
+  <text x="620" y="306" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#6b7280" font-style="italic">Continues accurately</text>
+  <text x="620" y="319" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#6b7280" font-style="italic">during Kafka/Flink outages</text>
+  <line x1="540" y1="308" x2="480" y2="314" stroke="#d9d8d4" stroke-width="1" stroke-dasharray="3,2"/>
+
+  <!-- Arrow to decision -->
+  <line x1="360" y1="344" x2="360" y2="374" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Budget Pacing Engine -->
+  <rect x="240" y="374" width="240" height="44" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1"/>
+  <text x="360" y="393" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#065f46">Budget Pacing Decision</text>
+  <text x="360" y="408" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#047857">Serve this ad? How much budget remains?</text>
+
+  <!-- SLA annotation -->
+  <text x="360" y="432" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#d97706" font-weight="600">End-to-end latency SLA: 30ms</text>
+  <text x="360" y="448" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#6b7280">Before Druid: over-delivery and under-delivery from batch and streaming-to-batch approaches</text>
+</svg>

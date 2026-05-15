@@ -1,0 +1,59 @@
+<svg viewBox="0 0 720 380" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>LifeStreet — Programmatic RTB at 5PB on ClickHouse</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2 2L8 5L2 8" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <rect width="720" height="380" fill="#fafaf8"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#0f0f0f">LifeStreet — Programmatic RTB at 5PB</text>
+  <text x="360" y="48" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b7280">One ClickHouse cluster · multiple workloads · 5PB geo-distributed · adopted 2016</text>
+
+  <!-- Four input workloads -->
+  <rect x="40" y="80" width="120" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="100" y="98" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#1e40af">RTB Data</text>
+  <text x="100" y="113" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">Bid stream logs</text>
+
+  <rect x="40" y="140" width="120" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="100" y="158" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#1e40af">Campaign Budgets</text>
+  <text x="100" y="173" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">Real-time spend</text>
+
+  <rect x="40" y="200" width="120" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="100" y="218" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#1e40af">DMP Data</text>
+  <text x="100" y="233" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">Audience segments</text>
+
+  <rect x="40" y="260" width="120" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="100" y="278" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#1e40af">Raw Logs</text>
+  <text x="100" y="293" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">Events &amp; analytics</text>
+
+  <!-- Arrows into ClickHouse -->
+  <line x1="160" y1="102" x2="270" y2="175" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="160" y1="162" x2="270" y2="185" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="160" y1="222" x2="270" y2="200" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="160" y1="282" x2="270" y2="215" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- ClickHouse -->
+  <rect x="270" y="140" width="200" height="100" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="370" y="168" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#5b21b6">ClickHouse</text>
+  <text x="370" y="185" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#7c3aed">Geo-distributed cluster</text>
+  <text x="370" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#7c3aed">5PB total storage</text>
+  <text x="370" y="215" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#7c3aed">One system · multiple workloads</text>
+  <text x="370" y="230" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#7c3aed" font-style="italic">First US adtech company on ClickHouse (2016)</text>
+
+  <!-- Output consumers -->
+  <line x1="470" y1="180" x2="510" y2="155" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="470" y1="200" x2="510" y2="215" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <rect x="510" y="120" width="170" height="44" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1"/>
+  <text x="595" y="138" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#065f46">Real-Time Analytics</text>
+  <text x="595" y="153" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#047857">Campaign dashboards</text>
+
+  <rect x="510" y="196" width="170" height="44" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1"/>
+  <text x="595" y="214" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#065f46">Budget Pacing</text>
+  <text x="595" y="229" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#047857">Real-time spend tracking</text>
+
+  <!-- Key insight box -->
+  <rect x="40" y="326" width="640" height="36" rx="8" fill="#f5f4f0" stroke="#e5e4e0" stroke-width="1"/>
+  <text x="360" y="341" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#6b7280">KEY INSIGHT</text>
+  <text x="360" y="355" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#3a3a3a">"One database for multiple tasks" reduces operational overhead — vs. running separate systems for RTB, budgets, DMP, and logs</text>
+</svg>

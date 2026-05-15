@@ -1,0 +1,60 @@
+---
+const { slug, title, company, technology, categories = [], summary, starred } = Astro.props;
+
+const categoryLabels = {
+  'streaming-olap':          'Streaming OLAP',
+  'retail-media':            'Retail Media',
+  'ctv-measurement':         'CTV Measurement',
+  'mmm-attribution':         'MMM & Attribution',
+  'composable-cdp':          'Composable CDP',
+  'databricks-vs-snowflake': 'Databricks vs Snowflake',
+  'clean-rooms':             'Clean Rooms',
+  'kafka-flink':             'Kafka & Flink',
+  'why-not-snowflake':       'Why Not Snowflake',
+};
+---
+
+<article
+  style="position: relative; height: 100%; border: 1px solid #e5e4e0; border-radius: 8px; padding: 24px; background: #fff; transition: border-color 150ms ease; display: flex; flex-direction: column; gap: 10px;"
+  onmouseover="this.style.borderColor='#534ab7'"
+  onmouseout="this.style.borderColor='#e5e4e0'"
+>
+  {starred && (
+    <div style="position: absolute; top: 16px; right: 16px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #8c6d2f; background: #fdf8ee; border: 1px solid #e8d9b5; padding: 3px 8px; border-radius: 99px;">
+      Priority
+    </div>
+  )}
+
+  <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #8c6d2f;">
+    {company}
+  </span>
+
+  <span style="display: inline-block; font-size: 11px; font-weight: 500; background: #f0eeff; color: #534ab7; padding: 3px 10px; border-radius: 99px; width: fit-content;">
+    {technology}
+  </span>
+
+  <h2 style="font-size: 15px; font-weight: 600; line-height: 1.45; letter-spacing: -0.01em; color: #0f0f0f; flex-grow: 1;">
+    <a
+      href={`/cases/${slug}`}
+      style="color: inherit; text-decoration: none;"
+      onmouseover="this.style.color='#534ab7'"
+      onmouseout="this.style.color='inherit'"
+    >
+      {title}
+    </a>
+  </h2>
+
+  <p style="font-size: 13px; line-height: 1.65; color: #5a5a5a; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">
+    {summary}
+  </p>
+
+  {categories.length > 0 && (
+    <div style="display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; padding-top: 10px; border-top: 1px solid #f0efeb;">
+      {categories.map((cat) => (
+        <span style="font-size: 11px; color: #6b6b6b; background: #f5f4f0; padding: 2px 8px; border-radius: 99px;">
+          {categoryLabels[cat] || cat}
+        </span>
+      ))}
+    </div>
+  )}
+</article>

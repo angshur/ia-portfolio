@@ -1,0 +1,49 @@
+<svg viewBox="0 0 720 340" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Deep Sync — Identity Spine for 98% of U.S. Households</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2 2L8 5L2 8" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <rect width="720" height="340" fill="#fafaf8"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#0f0f0f">Deep Sync — Identity Spine for 98% of U.S. Households</text>
+  <text x="360" y="48" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b7280">Databricks Lakehouse · most accurate attribute data at national scale · Databricks Summit 2025</text>
+
+  <!-- Data sources -->
+  <rect x="40" y="80" width="120" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="100" y="99" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#1e40af">Public Records</text>
+  <text x="100" y="114" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">Address, demographics</text>
+
+  <rect x="40" y="140" width="120" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="100" y="159" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#1e40af">Credit Headers</text>
+  <text x="100" y="174" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">Name, address history</text>
+
+  <rect x="40" y="200" width="120" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="100" y="219" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#1e40af">Device Graphs</text>
+  <text x="100" y="234" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">Cross-device signals</text>
+
+  <line x1="160" y1="102" x2="240" y2="172" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="160" y1="162" x2="240" y2="182" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="160" y1="222" x2="240" y2="192" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Databricks Lakehouse -->
+  <rect x="240" y="140" width="220" height="84" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="350" y="166" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#5b21b6">Databricks Lakehouse</text>
+  <text x="350" y="184" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#7c3aed">Identity resolution at scale</text>
+  <text x="350" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#7c3aed">ML-powered entity matching</text>
+  <text x="350" y="214" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#7c3aed" font-style="italic">Most accurate attribute data at this scale</text>
+
+  <line x1="460" y1="182" x2="510" y2="182" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Identity Spine output -->
+  <rect x="510" y="140" width="170" height="84" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="595" y="165" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#92400e">Identity Spine</text>
+  <text x="595" y="183" text-anchor="middle" font-family="system-ui,sans-serif" font-size="24" font-weight="700" fill="#d97706">98%</text>
+  <text x="595" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">of U.S. households</text>
+  <text x="595" y="215" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">covered with attributes</text>
+
+  <!-- Use cases -->
+  <rect x="40" y="278" width="640" height="44" rx="8" fill="#f5f4f0" stroke="#e5e4e0" stroke-width="1"/>
+  <text x="360" y="297" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#6b7280">WHAT THIS ENABLES</text>
+  <text x="360" y="314" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#3a3a3a">Lookalike modeling · audience segmentation · targeting at national scale · the foundation any serious audience program requires</text>
+</svg>

@@ -1,0 +1,142 @@
+---
+import Base from '../../layouts/Base.astro';
+import CaseCard from '../../components/CaseCard.astro';
+import cases from '../../data/cases.json';
+
+const allCategories = [
+  { id: 'streaming-olap',          label: 'Streaming OLAP' },
+  { id: 'retail-media',            label: 'Retail Media' },
+  { id: 'ctv-measurement',         label: 'CTV Measurement' },
+  { id: 'mmm-attribution',         label: 'MMM & Attribution' },
+  { id: 'composable-cdp',          label: 'Composable CDP' },
+  { id: 'databricks-vs-snowflake', label: 'Databricks vs Snowflake' },
+  { id: 'clean-rooms',             label: 'Clean Rooms' },
+  { id: 'kafka-flink',             label: 'Kafka & Flink' },
+  { id: 'why-not-snowflake',       label: 'Why Not Snowflake' },
+];
+---
+
+<Base title="Case Studies | Angshuman Rudra">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px;">
+
+    <div style="margin-bottom: 48px;">
+      <p style="font-size: 13px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: #8c6d2f; margin-bottom: 12px;">
+        Case Studies
+      </p>
+      <h1 style="font-size: clamp(1.75rem, 4vw, 2.5rem); font-weight: 700; letter-spacing: -0.03em; color: #0f0f0f; margin-bottom: 16px;">
+        30 adtech architectures, annotated.
+      </h1>
+      <p style="font-size: 15px; color: #5a5a5a; max-width: 560px; line-height: 1.7;">
+        One practitioner's read on the real decisions — technology choices, trade-offs, and what I'd do differently. Filter by topic below.
+      </p>
+    </div>
+
+    <div style="margin-bottom: 32px;">
+      <div id="filter-bar" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px;">
+        {allCategories.map((cat) => (
+          <button
+            data-filter={cat.id}
+            style="font-size: 13px; font-weight: 500; padding: 6px 14px; border-radius: 99px; border: 1px solid #d9d8d4; background: #fff; color: #5a5a5a; cursor: pointer; transition: all 150ms ease; white-space: nowrap;"
+          >
+            {cat.label}
+          </button>
+        ))}
+      </div>
+      <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+        <p style="font-size: 13px; color: #6b6b6b;">
+          <span id="case-count">{cases.length}</span> case {cases.length === 1 ? 'study' : 'studies'}
+        </p>
+        <button
+          id="clear-filters"
+          style="display: none; font-size: 13px; color: #534ab7; background: none; border: none; cursor: pointer; padding: 0; text-decoration: underline; text-underline-offset: 3px;"
+        >
+          Clear filters
+        </button>
+      </div>
+    </div>
+
+    <div id="case-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+      {cases.map((c) => (
+        <div data-categories={c.categories ? c.categories.join(',') : ''}>
+          <CaseCard
+            slug={c.slug}
+            title={c.title}
+            company={c.company}
+            technology={c.technology}
+            categories={c.categories}
+            tags={c.tags}
+            summary={c.summary}
+            starred={c.starred}
+          />
+        </div>
+      ))}
+    </div>
+
+  </div>
+</Base>
+
+<style>
+  @media (max-width: 900px) {
+    #case-grid { grid-template-columns: repeat(2, 1fr) !important; }
+  }
+  @media (max-width: 580px) {
+    #case-grid { grid-template-columns: 1fr !important; }
+  }
+</style>
+
+<script>
+  (function () {
+    const filterBar = document.getElementById('filter-bar');
+    const caseGrid = document.getElementById('case-grid');
+    const countEl = document.getElementById('case-count');
+    const clearBtn = document.getElementById('clear-filters');
+    if (!filterBar || !caseGrid || !countEl || !clearBtn) return;
+
+    const filterButtons = filterBar.querySelectorAll('button[data-filter]');
+    const cardWrappers = caseGrid.querySelectorAll('[data-categories]');
+    const activeFilters = new Set();
+
+    function updateCount() {
+      const visible = Array.from(cardWrappers).filter(el => !el.classList.contains('hidden')).length;
+      countEl.textContent = String(visible);
+    }
+
+    function applyFilters() {
+      if (activeFilters.size === 0) {
+        cardWrappers.forEach(el => el.classList.remove('hidden'));
+        clearBtn.style.display = 'none';
+      } else {
+        clearBtn.style.display = 'inline';
+        cardWrappers.forEach(el => {
+          const cats = (el.getAttribute('data-categories') || '').split(',').map(s => s.trim()).filter(Boolean);
+          const matches = Array.from(activeFilters).some(f => cats.includes(f));
+          el.classList.toggle('hidden', !matches);
+        });
+      }
+      updateCount();
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        if (!filter) return;
+        if (activeFilters.has(filter)) {
+          activeFilters.delete(filter);
+          btn.style.cssText = 'font-size:13px;font-weight:500;padding:6px 14px;border-radius:99px;border:1px solid #d9d8d4;background:#fff;color:#5a5a5a;cursor:pointer;transition:all 150ms ease;white-space:nowrap;';
+        } else {
+          activeFilters.add(filter);
+          btn.style.cssText = 'font-size:13px;font-weight:500;padding:6px 14px;border-radius:99px;border:1px solid #534ab7;background:#f0eeff;color:#534ab7;cursor:pointer;transition:all 150ms ease;white-space:nowrap;';
+        }
+        applyFilters();
+      });
+    });
+
+    clearBtn.addEventListener('click', () => {
+      activeFilters.clear();
+      filterButtons.forEach(btn => {
+        btn.style.cssText = 'font-size:13px;font-weight:500;padding:6px 14px;border-radius:99px;border:1px solid #d9d8d4;background:#fff;color:#5a5a5a;cursor:pointer;transition:all 150ms ease;white-space:nowrap;';
+      });
+      applyFilters();
+    });
+  })();
+</script>

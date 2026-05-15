@@ -1,0 +1,41 @@
+<svg viewBox="0 0 720 380" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>The RMN Fragmentation Problem</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2 2L8 5L2 8" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <rect width="720" height="380" fill="#fafaf8"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#0f0f0f">The RMN Fragmentation Problem</text>
+  <text x="360" y="48" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b7280">Amazon + Walmart = 84% · 200+ networks · incompatible measurement windows · Snowflake opportunity</text>
+
+  <!-- Market share -->
+  <rect x="40" y="72" width="200" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="140" y="95" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#1e40af">Amazon + Walmart</text>
+  <text x="140" y="116" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="#1e40af">84%</text>
+  <text x="140" y="142" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">of all RMN ad spend in 2025</text>
+
+  <rect x="260" y="72" width="200" height="80" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1"/>
+  <text x="360" y="95" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#dc2626">200+ Other Networks</text>
+  <text x="360" y="116" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="#dc2626">16%</text>
+  <text x="360" y="142" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#ef4444">competing for the rest</text>
+
+  <!-- Fragmentation -->
+  <rect x="480" y="72" width="200" height="80" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="580" y="90" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#92400e">Attribution Windows</text>
+  <text x="580" y="108" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">Walmart: 14-day window</text>
+  <text x="580" y="124" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">Kroger: 7-day window</text>
+  <text x="580" y="140" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">Others: various (non-standard)</text>
+
+  <!-- Problem -->
+  <rect x="40" y="188" width="640" height="60" rx="8" fill="#fee2e2" stroke="#fca5a5" stroke-width="1"/>
+  <text x="360" y="210" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#dc2626">THE PROBLEM</text>
+  <text x="360" y="228" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#7f1d1d">Cross-platform comparison is nearly impossible. A brand running on 5 RMNs gets 5 different attribution methodologies.</text>
+  <text x="360" y="244" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#7f1d1d">IAB incrementality frameworks released Oct 2025 — adoption still slow.</text>
+
+  <!-- Snowflake opportunity -->
+  <rect x="40" y="272" width="640" height="60" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+  <text x="360" y="294" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#065f46">THE SNOWFLAKE OPPORTUNITY</text>
+  <text x="360" y="312" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#047857">Any brand managing multiple RMNs needs a data warehouse as the normalization layer.</text>
+  <text x="360" y="328" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#047857">The brand that controls the data warehouse controls the normalization — and the measurement narrative.</text>
+</svg>

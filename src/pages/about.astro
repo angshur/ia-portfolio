@@ -1,0 +1,96 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="About | Angshuman Rudra" description="20 years of adtech and data infrastructure — how I think about the problems, and why this portfolio exists.">
+  <div style="max-width: 800px; margin: 0 auto; padding: 0 24px;">
+
+    <p style="font-size: 13px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: #8c6d2f; margin-bottom: 20px;">
+      About
+    </p>
+
+    <h1 style="font-size: clamp(1.75rem, 4vw, 2.75rem); font-weight: 700; line-height: 1.2; letter-spacing: -0.03em; color: #0f0f0f; margin-bottom: 40px;">
+      Architecture is a set of decisions under constraint.
+    </h1>
+
+    <div style="display: flex; flex-direction: column; gap: 24px; font-size: 1.0625rem; line-height: 1.8; color: #3a3a3a; margin-bottom: 56px;">
+      <p>
+        I started as a backend developer. Then data engineering. Then systems architecture across big tech — the kind of work where the decisions you make in week one are still load-bearing in year three. Over twenty years I've sat at the table when the choice was "do we move to Kafka or can we get another year out of this batch pipeline," and I've seen what happens when you get that call wrong.
+      </p>
+      <p>
+        Now I'm Head of AI Products and Head of Product at a marketing technology company, running a parallel studio of startups on the side. The common thread across all of it is the same thing it always was: systems that work at scale, measurement that's honest, and the discipline to not ship something until it's actually ready.
+      </p>
+      <p>
+        This portfolio exists because a resume doesn't communicate architectural thinking. You can list ClickHouse and Snowflake and Druid on a resume. What you can't list is the twenty minutes of whiteboard that explains why you'd choose one over another for a specific workload at a specific scale — and whether you've seen what happens when you get it wrong. That's what these case studies are for.
+      </p>
+    </div>
+
+    <hr style="border: none; border-top: 1px solid #e5e4e0; margin-bottom: 48px;" />
+
+    <!-- Five Domains -->
+    <section style="margin-bottom: 56px;">
+      <h2 style="font-size: 1.125rem; font-weight: 600; letter-spacing: -0.01em; color: #0f0f0f; margin-bottom: 24px;">How I operate</h2>
+      <div style="display: flex; flex-direction: column; gap: 0; border: 1px solid #e5e4e0; border-radius: 8px; overflow: hidden;">
+        {[
+          { domain: 'Product Manager', desc: 'Day job. Roadmaps, specs, stakeholder alignment, prioritization. Systems thinker applied to product problems.' },
+          { domain: 'Builder', desc: 'Startups, consulting sites, personal tools. Ship fast, park cleanly, resume without ceremony.' },
+          { domain: 'Content Creator', desc: 'Writing, multi-channel publishing, building in public. Still developing this muscle deliberately.' },
+          { domain: 'Learner', desc: 'Reading, research, staying current. Synthesis is the output — not just consumption.' },
+          { domain: 'Life Ops', desc: 'Finance, family, network, health, admin. Necessary, not always loved, never optional.' },
+        ].map((row, i) => (
+          <div style={`display: flex; gap: 24px; padding: 18px 24px; ${i > 0 ? 'border-top: 1px solid #e5e4e0;' : ''} background: #fff;`}>
+            <span style="font-size: 13px; font-weight: 600; color: #0f0f0f; min-width: 160px; padding-top: 2px;">{row.domain}</span>
+            <span style="font-size: 14px; color: #5a5a5a; line-height: 1.6;">{row.desc}</span>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- Data Infrastructure thinking -->
+    <section style="margin-bottom: 56px;">
+      <h2 style="font-size: 1.125rem; font-weight: 600; letter-spacing: -0.01em; color: #0f0f0f; margin-bottom: 20px;">How I think about data infrastructure</h2>
+      <div style="font-size: 1.0625rem; line-height: 1.8; color: #3a3a3a; display: flex; flex-direction: column; gap: 20px;">
+        <p>
+          The warehouse isn't a technology choice, it's a strategic one. When a team says "we use Snowflake," I want to know whether they're using it as a storage layer, a compute layer, or an activation layer — because those are three different architectural decisions with very different implications for cost, latency, and organizational capability.
+        </p>
+        <p>
+          Real-time is a spectrum. The question isn't "do we need real-time" — it's "what's the actual latency requirement, and what's the operational cost of maintaining it." Druid and Pinot make sense for sub-second OLAP at scale. Snowflake makes sense for batch/historical work. ClickHouse makes sense when you need both and you're willing to pay the operational overhead. Most teams don't think clearly about where they actually sit on that spectrum before they commit to a stack.
+        </p>
+        <p>
+          Measurement is the hardest problem. Not because the technology is hard — the tech is mostly solved — but because clean measurement requires organizational discipline to run experiments correctly, patience to let them run long enough, and honesty to report what the data actually says when it contradicts what marketing wants to hear.
+        </p>
+      </div>
+    </section>
+
+    <!-- Currently -->
+    <section style="margin-bottom: 56px; padding: 28px; background: #f5f4f0; border-radius: 8px; border: 1px solid #e5e4e0;">
+      <h2 style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #8c6d2f; margin-bottom: 16px;">Currently</h2>
+      <ul style="font-size: 15px; line-height: 1.8; color: #3a3a3a; display: flex; flex-direction: column; gap: 8px; list-style: none; padding: 0;">
+        <li>→ Head of AI Products + Head of Product at a marketing technology company</li>
+        <li>→ Running a portfolio of startup projects on the side (Orino AI, SaasMatchup, others)</li>
+        <li>→ Targeting Snowflake Industry Architect — the intersection of data infrastructure and customer-facing advisory</li>
+        <li>→ Building in public when time allows</li>
+      </ul>
+    </section>
+
+    <!-- Links -->
+    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+      <a href="#" style="font-size: 14px; font-weight: 500; color: #534ab7; text-decoration: none; padding: 10px 20px; border: 1px solid #534ab7; border-radius: 6px; transition: all 150ms ease;"
+        onmouseover="this.style.background='#534ab7';this.style.color='#fff'"
+        onmouseout="this.style.background='transparent';this.style.color='#534ab7'">
+        LinkedIn →
+      </a>
+      <a href="#" style="font-size: 14px; font-weight: 500; color: #534ab7; text-decoration: none; padding: 10px 20px; border: 1px solid #534ab7; border-radius: 6px; transition: all 150ms ease;"
+        onmouseover="this.style.background='#534ab7';this.style.color='#fff'"
+        onmouseout="this.style.background='transparent';this.style.color='#534ab7'">
+        GitHub →
+      </a>
+      <a href="/contact" style="font-size: 14px; font-weight: 500; color: #0f0f0f; text-decoration: none; padding: 10px 20px; border: 1px solid #e5e4e0; border-radius: 6px; transition: all 150ms ease;"
+        onmouseover="this.style.borderColor='#0f0f0f'"
+        onmouseout="this.style.borderColor='#e5e4e0'">
+        Contact
+      </a>
+    </div>
+
+  </div>
+</Base>

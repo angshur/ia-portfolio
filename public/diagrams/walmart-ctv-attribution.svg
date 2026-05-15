@@ -1,0 +1,49 @@
+<svg viewBox="0 0 720 420" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Walmart — Scintilla + Vizio = CTV-to-Store Attribution Loop</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2 2L8 5L2 8" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <rect width="720" height="420" fill="#fafaf8"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#0f0f0f">Walmart — CTV-to-Store Attribution Loop</text>
+  <text x="360" y="48" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b7280">$4.4B ad revenue FY2025 · Vizio acquisition ($2.3B) · Scintilla platform · cross-channel identity</text>
+
+  <!-- Three touchpoints -->
+  <rect x="40" y="88" width="160" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="120" y="110" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#1e40af">Mobile</text>
+  <text x="120" y="127" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">Walmart app browse</text>
+  <text x="120" y="142" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">Walmart+ membership</text>
+
+  <rect x="280" y="88" width="160" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="360" y="110" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#1e40af">In-Store</text>
+  <text x="360" y="127" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">Scan &amp; Go checkout</text>
+  <text x="360" y="142" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">Purchase transaction</text>
+
+  <rect x="520" y="88" width="160" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="600" y="110" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#1e40af">CTV / Smart TV</text>
+  <text x="600" y="127" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">Vizio viewing data</text>
+  <text x="600" y="142" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">ACR: what they watched</text>
+
+  <!-- Arrows to Scintilla -->
+  <line x1="120" y1="152" x2="280" y2="230" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="360" y1="152" x2="360" y2="220" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="600" y1="152" x2="440" y2="230" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Scintilla -->
+  <rect x="200" y="220" width="320" height="80" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="360" y="247" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#5b21b6">Scintilla (Walmart's Data Platform)</text>
+  <text x="360" y="264" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#7c3aed">Cross-channel identity resolution</text>
+  <text x="360" y="279" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#7c3aed">One member: mobile → in-store → CTV in a single evening</text>
+  <text x="360" y="292" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#7c3aed" font-style="italic">Vizio ($2.3B acquisition) added the CTV identity layer</text>
+
+  <!-- Attribution output -->
+  <line x1="360" y1="300" x2="360" y2="330" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="200" y="330" width="320" height="44" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+  <text x="360" y="351" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#065f46">Store-Level Sales Attribution</text>
+  <text x="360" y="367" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#047857">CTV ad → in-store purchase loop closed</text>
+
+  <!-- Moat annotation -->
+  <rect x="40" y="386" width="640" height="24" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="360" y="403" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#92400e" font-weight="500">No smaller RMN can replicate this — the identity spine spanning CTV + digital + in-store is the moat</text>
+</svg>

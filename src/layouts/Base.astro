@@ -1,0 +1,75 @@
+---
+import { ViewTransitions } from 'astro:transitions';
+
+const { title, description = "30 adtech case studies from a 20-year industry practitioner. Real architecture, real scale, real opinions." } = Astro.props;
+
+const currentPath = Astro.url.pathname;
+
+function isActive(path) {
+  if (path === '/') return currentPath === '/';
+  return currentPath.startsWith(path);
+}
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={Astro.url.href} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <ViewTransitions />
+    <style is:global>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background-color: #fafaf8;
+        color: #0f0f0f;
+        -webkit-font-smoothing: antialiased;
+        scroll-behavior: smooth;
+      }
+      body { min-height: 100vh; display: flex; flex-direction: column; line-height: 1.6; }
+      ::selection { background: #534ab7; color: #fff; }
+      .hidden { display: none !important; }
+      .nav-link {
+        font-size: 14px; font-weight: 400; color: #0f0f0f;
+        text-decoration: none; letter-spacing: 0.01em;
+        opacity: 0.6; transition: color 150ms ease, opacity 150ms ease;
+      }
+      .nav-link:hover { color: #534ab7; opacity: 1; }
+      .nav-active { font-weight: 600; color: #534ab7 !important; opacity: 1 !important; }
+    </style>
+  </head>
+  <body>
+    <header style="border-bottom: 1px solid #e5e4e0; background: #fafaf8; position: sticky; top: 0; z-index: 50;">
+      <nav style="max-width: 1200px; margin: 0 auto; padding: 0 24px; height: 56px; display: flex; align-items: center; justify-content: space-between;">
+        <a href="/" style="font-size: 15px; font-weight: 600; letter-spacing: -0.02em; color: #0f0f0f; text-decoration: none;">
+          Angshuman Rudra
+        </a>
+        <ul style="list-style: none; display: flex; gap: 32px; align-items: center;">
+          <li><a href="/cases" class={`nav-link${isActive('/cases') ? ' nav-active' : ''}`}>Cases</a></li>
+          <li><a href="/about" class={`nav-link${isActive('/about') ? ' nav-active' : ''}`}>About</a></li>
+          <li><a href="/contact" class={`nav-link${isActive('/contact') ? ' nav-active' : ''}`}>Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main style="flex: 1; padding: 64px 0 96px;">
+      <slot />
+    </main>
+    <footer style="border-top: 1px solid #e5e4e0; padding: 24px; text-align: center;">
+      <p style="font-size: 13px; color: #6b6b6b; letter-spacing: 0.02em;">
+        © 2026 · Built with Astro · Deployed on Vercel
+      </p>
+    </footer>
+  </body>
+</html>

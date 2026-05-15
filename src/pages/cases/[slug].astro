@@ -1,0 +1,159 @@
+---
+import Base from '../../layouts/Base.astro';
+import cases from '../../data/cases.json';
+
+export function getStaticPaths() {
+  return cases.map(c => ({ params: { slug: c.slug }, props: { case: c } }));
+}
+
+const { case: c } = Astro.props;
+const idx = cases.findIndex(cs => cs.slug === c.slug);
+const prev = idx > 0 ? cases[idx - 1] : null;
+const next = idx < cases.length - 1 ? cases[idx + 1] : null;
+
+const categoryLabels = {
+  'streaming-olap':          'Streaming OLAP',
+  'retail-media':            'Retail Media',
+  'ctv-measurement':         'CTV Measurement',
+  'mmm-attribution':         'MMM & Attribution',
+  'composable-cdp':          'Composable CDP',
+  'databricks-vs-snowflake': 'Databricks vs Snowflake',
+  'clean-rooms':             'Clean Rooms',
+  'kafka-flink':             'Kafka & Flink',
+  'why-not-snowflake':       'Why Not Snowflake',
+};
+---
+
+<Base title={`${c.title} | Angshuman Rudra`} description={c.summary}>
+  <div style="max-width: 900px; margin: 0 auto; padding: 0 24px;">
+
+    <!-- Breadcrumb -->
+    <nav style="margin-bottom: 40px; font-size: 13px; color: #6b6b6b;">
+      <a href="/cases" style="color: #534ab7; text-decoration: none; opacity: 0.8;"
+        onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'">Cases</a>
+      <span style="margin: 0 8px;">·</span>
+      <span>{c.company}</span>
+    </nav>
+
+    <!-- Hero -->
+    <header style="margin-bottom: 48px;">
+      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px; flex-wrap: wrap;">
+        <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #8c6d2f;">
+          {c.company}
+        </span>
+        <span style="font-size: 11px; font-weight: 500; background: #f0eeff; color: #534ab7; padding: 3px 10px; border-radius: 99px;">
+          {c.technology}
+        </span>
+        {c.starred && (
+          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #8c6d2f; background: #fdf8ee; border: 1px solid #e8d9b5; padding: 3px 8px; border-radius: 99px;">
+            Priority Case
+          </span>
+        )}
+      </div>
+      <h1 style="font-size: clamp(1.75rem, 4vw, 2.5rem); font-weight: 700; line-height: 1.2; letter-spacing: -0.03em; color: #0f0f0f; margin-bottom: 16px;">
+        {c.title}
+      </h1>
+      <p style="font-size: 1.0625rem; line-height: 1.7; color: #5a5a5a; max-width: 680px;">
+        {c.summary}
+      </p>
+    </header>
+
+    <!-- Architecture Diagram -->
+    <div style="margin-bottom: 48px; background: #f5f4f0; border: 1px solid #e5e4e0; border-radius: 8px; padding: 32px; text-align: center;">
+      <img
+        src={`/diagrams/${c.diagramFile}`}
+        alt={`Architecture diagram: ${c.title}`}
+        style="max-width: 100%; height: auto;"
+        loading="lazy"
+      />
+    </div>
+
+    <!-- Scale / Before / After -->
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 48px;">
+      <div style="border: 1px solid #e5e4e0; border-radius: 8px; padding: 20px; background: #fff;">
+        <p style="font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6b6b6b; margin-bottom: 10px;">Scale</p>
+        <p style="font-size: 14px; line-height: 1.6; color: #0f0f0f;">{c.scale || '—'}</p>
+      </div>
+      <div style="border: 1px solid #e5e4e0; border-radius: 8px; padding: 20px; background: #fff;">
+        <p style="font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6b6b6b; margin-bottom: 10px;">Before</p>
+        <p style="font-size: 14px; line-height: 1.6; color: #0f0f0f;">{c.before || '—'}</p>
+      </div>
+      <div style="border: 1px solid #e5e4e0; border-radius: 8px; padding: 20px; background: #fff;">
+        <p style="font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6b6b6b; margin-bottom: 10px;">After</p>
+        <p style="font-size: 14px; line-height: 1.6; color: #0f0f0f;">{c.after || '—'}</p>
+      </div>
+    </div>
+
+    <!-- Key Insight -->
+    <div style="margin-bottom: 32px; padding: 28px; border-left: 3px solid #534ab7; background: #fafaf8;">
+      <p style="font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #534ab7; margin-bottom: 12px;">Key Insight</p>
+      <p style="font-size: 1rem; line-height: 1.75; color: #1a1a1a;">{c.keyInsight}</p>
+    </div>
+
+    <!-- Talking Point -->
+    <div style="margin-bottom: 32px; padding: 28px; background: #f5f0e8; border: 1px solid #e8d9b5; border-radius: 8px;">
+      <p style="font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8c6d2f; margin-bottom: 12px;">In a Snowflake Conversation</p>
+      <p style="font-size: 1rem; line-height: 1.75; color: #1a1a1a;">{c.talkingPoint}</p>
+    </div>
+
+    <!-- My Angle -->
+    <div style="margin-bottom: 48px; padding: 28px; border: 1px solid #e5e4e0; border-radius: 8px; background: #fff;">
+      <p style="font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6b6b6b; margin-bottom: 12px;">My Read</p>
+      {c.myAngle ? (
+        <p style="font-size: 1rem; line-height: 1.75; color: #1a1a1a;">{c.myAngle}</p>
+      ) : (
+        <p style="font-size: 1rem; line-height: 1.75; color: #9a9a9a; font-style: italic;">Practitioner commentary coming soon.</p>
+      )}
+    </div>
+
+    <!-- Tags -->
+    {c.tags && c.tags.length > 0 && (
+      <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 48px;">
+        {c.tags.map(tag => (
+          <span style="font-size: 12px; color: #6b6b6b; background: #f5f4f0; padding: 4px 10px; border-radius: 99px; border: 1px solid #e5e4e0;">
+            {tag}
+          </span>
+        ))}
+      </div>
+    )}
+
+    <!-- Relevant Conversations -->
+    {c.relevantConversations && c.relevantConversations.length > 0 && (
+      <div style="margin-bottom: 48px; padding: 20px; background: #f5f4f0; border-radius: 8px;">
+        <p style="font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6b6b6b; margin-bottom: 12px;">Relevant Conversations</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 6px;">
+          {c.relevantConversations.map(conv => (
+            <span style="font-size: 12px; font-weight: 500; color: #534ab7; background: #f0eeff; padding: 4px 10px; border-radius: 99px;">
+              {categoryLabels[conv] || conv}
+            </span>
+          ))}
+        </div>
+      </div>
+    )}
+
+    <!-- Prev / Next Navigation -->
+    <nav style="display: flex; justify-content: space-between; padding-top: 32px; border-top: 1px solid #e5e4e0; gap: 16px;">
+      {prev ? (
+        <a href={`/cases/${prev.slug}`} style="flex: 1; text-decoration: none; color: inherit;">
+          <p style="font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6b6b6b; margin-bottom: 6px;">← Previous</p>
+          <p style="font-size: 14px; font-weight: 500; color: #534ab7;">{prev.title}</p>
+        </a>
+      ) : <div style="flex: 1;" />}
+      {next ? (
+        <a href={`/cases/${next.slug}`} style="flex: 1; text-align: right; text-decoration: none; color: inherit;">
+          <p style="font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6b6b6b; margin-bottom: 6px;">Next →</p>
+          <p style="font-size: 14px; font-weight: 500; color: #534ab7;">{next.title}</p>
+        </a>
+      ) : <div style="flex: 1;" />}
+    </nav>
+
+  </div>
+</Base>
+
+<style>
+  @media (max-width: 640px) {
+    div[style*="grid-template-columns: repeat(3, 1fr)"] {
+      grid-template-columns: 1fr !important;
+    }
+  }
+</style>

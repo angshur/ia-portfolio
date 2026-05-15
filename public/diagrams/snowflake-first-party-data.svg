@@ -1,0 +1,72 @@
+<svg viewBox="0 0 720 400" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Snowflake + First-Party Data Stack (CDPs + The Trade Desk)</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2 2L8 5L2 8" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <rect width="720" height="400" fill="#fafaf8"/>
+
+  <!-- Title -->
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#0f0f0f">Snowflake + First-Party Data Stack</text>
+  <text x="360" y="48" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6b7280">CDPs → Snowflake (identity hub) → The Trade Desk · 7 clients live (Oct 2024)</text>
+
+  <!-- Layer labels -->
+  <text x="110" y="86" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" letter-spacing="0.08em" fill="#6b7280">DATA SOURCES</text>
+  <text x="300" y="86" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" letter-spacing="0.08em" fill="#6b7280">INGESTION</text>
+  <text x="450" y="86" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" letter-spacing="0.08em" fill="#6b7280">IDENTITY HUB</text>
+  <text x="620" y="86" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" letter-spacing="0.08em" fill="#6b7280">DESTINATION</text>
+
+  <!-- CDP Sources -->
+  <rect x="40" y="98" width="140" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="110" y="114" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1e40af">Simon Data</text>
+  <text x="110" y="129" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#2563eb">CDP</text>
+
+  <rect x="40" y="152" width="140" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="110" y="168" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1e40af">Tealium</text>
+  <text x="110" y="183" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#2563eb">CDP</text>
+
+  <rect x="40" y="206" width="140" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="110" y="222" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1e40af">Amplitude</text>
+  <text x="110" y="237" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#2563eb">Analytics</text>
+
+  <!-- Arrows to Snowpipe -->
+  <line x1="180" y1="118" x2="240" y2="162" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="180" y1="172" x2="240" y2="172" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="180" y1="226" x2="240" y2="182" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Snowpipe -->
+  <rect x="240" y="148" width="100" height="48" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
+  <text x="290" y="168" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#5b21b6">Snowpipe</text>
+  <text x="290" y="183" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#7c3aed">Continuous</text>
+  <text x="290" y="194" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#7c3aed">ingestion</text>
+
+  <!-- Arrow to Snowflake -->
+  <line x1="340" y1="172" x2="365" y2="172" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Snowflake (center, large) -->
+  <rect x="366" y="116" width="160" height="116" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="446" y="142" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#92400e">Snowflake</text>
+  <text x="446" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#b45309">Data Cloud</text>
+  <line x1="390" y1="166" x2="522" y2="166" stroke="#e8d9b5" stroke-width="1"/>
+  <text x="446" y="182" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#92400e">First-party data</text>
+  <text x="446" y="196" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#92400e">Identity resolution</text>
+  <text x="446" y="210" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#92400e">Audience activation</text>
+  <text x="446" y="224" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" fill="#b45309" font-style="italic">No direct API builds needed</text>
+
+  <!-- Arrow to The Trade Desk -->
+  <line x1="526" y1="174" x2="555" y2="174" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- The Trade Desk -->
+  <rect x="556" y="148" width="124" height="52" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+  <text x="618" y="168" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#065f46">The Trade Desk</text>
+  <text x="618" y="183" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#047857">DSP / programmatic</text>
+  <text x="618" y="195" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#047857">buying at scale</text>
+
+  <!-- Key annotation -->
+  <rect x="60" y="290" width="600" height="72" rx="8" fill="#f5f4f0" stroke="#e5e4e0" stroke-width="1"/>
+  <text x="360" y="312" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#6b7280">KEY INSIGHT FOR SNOWFLAKE CONVERSATIONS</text>
+  <text x="360" y="330" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#3a3a3a">The warehouse becomes the identity hub — not just storage, but the activation layer.</text>
+  <text x="360" y="348" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#3a3a3a">Partner integrations happen once at the warehouse layer — no point-to-point API builds.</text>
+  <text x="360" y="364" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#d97706" font-weight="500">7 clients live with this exact architecture as of October 2024</text>
+</svg>

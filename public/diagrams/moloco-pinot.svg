@@ -1,0 +1,87 @@
+<svg viewBox="0 0 720 460" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Moloco — DSP: 10 Minutes → Milliseconds with Apache Pinot</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2 2L8 5L2 8" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2 2L8 5L2 8" fill="none" stroke="#7c3aed" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <rect width="720" height="460" fill="#fafaf8"/>
+
+  <!-- Title -->
+  <text x="360" y="32" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#0f0f0f">Moloco — DSP: 10 Minutes → Milliseconds</text>
+  <text x="360" y="50" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6b7280">$1B+ annual ad spend · ~10PB data/day · 6M queries/second</text>
+
+  <!-- BEFORE section -->
+  <text x="180" y="82" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="0.08em" fill="#dc2626">BEFORE</text>
+  <line x1="60" y1="88" x2="320" y2="88" stroke="#fee2e2" stroke-width="1.5"/>
+
+  <!-- BEFORE flow -->
+  <rect x="60" y="100" width="180" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="150" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1e40af">Performance Query</text>
+  <text x="150" y="134" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#2563eb">Advertiser analytics request</text>
+
+  <line x1="240" y1="122" x2="280" y2="122" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <rect x="280" y="100" width="160" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="360" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#92400e">Legacy OLAP</text>
+  <text x="360" y="134" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#b45309">High cardinality + complex queries</text>
+
+  <rect x="280" y="156" width="160" height="32" rx="6" fill="#fee2e2" stroke="#fca5a5" stroke-width="1"/>
+  <text x="360" y="170" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#dc2626" font-weight="600">10-minute query latency</text>
+  <text x="360" y="182" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#ef4444">Unusable for real-time decisions</text>
+  <line x1="360" y1="144" x2="360" y2="156" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Migration arrow -->
+  <text x="360" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" fill="#6b7280">↓</text>
+  <rect x="280" y="224" width="160" height="24" rx="6" fill="#f5f4f0" stroke="#d9d8d4" stroke-width="1"/>
+  <text x="360" y="240" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6b7280" font-weight="500">Migration to Apache Pinot + StarTree</text>
+
+  <!-- AFTER section -->
+  <text x="360" y="270" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="0.08em" fill="#059669">AFTER</text>
+  <line x1="60" y1="276" x2="660" y2="276" stroke="#d1fae5" stroke-width="1.5"/>
+
+  <!-- Data ingestion path -->
+  <rect x="60" y="292" width="100" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="110" y="311" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#1e40af">Event Data</text>
+  <text x="110" y="326" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#2563eb">~10PB/day</text>
+
+  <line x1="160" y1="314" x2="195" y2="314" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <rect x="196" y="292" width="80" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="236" y="311" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#1e40af">Kafka</text>
+  <text x="236" y="326" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#2563eb">Streaming</text>
+
+  <line x1="276" y1="314" x2="311" y2="314" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Apache Pinot -->
+  <rect x="312" y="280" width="200" height="60" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="412" y="304" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#5b21b6">Apache Pinot</text>
+  <text x="412" y="320" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#7c3aed">StarTree managed service</text>
+  <text x="412" y="334" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#7c3aed">Real-time OLAP at massive scale</text>
+
+  <!-- Query path -->
+  <line x1="512" y1="310" x2="547" y2="310" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#arr-purple)"/>
+
+  <rect x="548" y="292" width="132" height="44" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1"/>
+  <text x="614" y="311" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#065f46">Advertiser Dashboard</text>
+  <text x="614" y="326" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#047857">Millisecond response</text>
+
+  <!-- Result boxes -->
+  <rect x="312" y="360" width="100" height="48" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1"/>
+  <text x="362" y="380" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#065f46">Latency</text>
+  <text x="362" y="395" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#059669">ms</text>
+
+  <rect x="428" y="360" width="104" height="48" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1"/>
+  <text x="480" y="380" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#065f46">Throughput</text>
+  <text x="480" y="395" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#059669">6M QPS</text>
+
+  <rect x="548" y="360" width="132" height="48" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1"/>
+  <text x="614" y="380" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#065f46">Ad Spend Managed</text>
+  <text x="614" y="395" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#059669">$1B+</text>
+
+  <!-- Bottom note -->
+  <text x="360" y="432" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6b7280" font-style="italic">6M QPS at millisecond latency is the upper end of what any system handles — this is what Pinot does that nothing else does</text>
+</svg>

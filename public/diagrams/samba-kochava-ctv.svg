@@ -1,0 +1,50 @@
+<svg viewBox="0 0 720 380" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Samba TV + Kochava — Unifying Linear + CTV + Mobile + In-Store</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2 2L8 5L2 8" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <rect width="720" height="380" fill="#fafaf8"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#0f0f0f">Samba TV + Kochava — Cross-Screen Attribution</text>
+  <text x="360" y="48" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b7280">50M smart TVs · ACR data · July 2025 · 94% of TV ads reach &lt;50% of households</text>
+
+  <!-- Data sources -->
+  <rect x="40" y="80" width="150" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="115" y="103" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#1e40af">Samba TV</text>
+  <text x="115" y="119" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">ACR data: 50M smart TVs</text>
+  <text x="115" y="130" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#2563eb">What they actually watched</text>
+
+  <rect x="210" y="80" width="150" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="285" y="103" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#1e40af">Mobile Ad IDs</text>
+  <text x="285" y="119" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">IDFA / GAID</text>
+  <text x="285" y="130" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#2563eb">App-level attribution</text>
+
+  <rect x="380" y="80" width="150" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="455" y="103" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#1e40af">Web Cookies</text>
+  <text x="455" y="119" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">Diminishing signal</text>
+  <text x="455" y="130" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#2563eb">Cross-site tracking</text>
+
+  <rect x="550" y="80" width="130" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="615" y="103" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#1e40af">Retail Loyalty</text>
+  <text x="615" y="119" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">In-store purchase</text>
+  <text x="615" y="130" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#2563eb">SKU-level transactions</text>
+
+  <!-- Arrows to identity graph -->
+  <line x1="115" y1="136" x2="260" y2="210" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="285" y1="136" x2="310" y2="210" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="455" y1="136" x2="410" y2="210" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="615" y1="136" x2="460" y2="210" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Kochava Identity Graph -->
+  <rect x="200" y="210" width="320" height="72" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="360" y="235" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#5b21b6">Kochava Identity Graph</text>
+  <text x="360" y="252" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#7c3aed">Joins ACR + mobile ad IDs + web cookies + retail loyalty</text>
+  <text x="360" y="267" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#7c3aed">Cross-screen reach &amp; frequency measurement</text>
+  <text x="360" y="276" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#7c3aed" font-style="italic">Snowflake Data Clean Rooms enable this at the infrastructure layer</text>
+
+  <rect x="40" y="310" width="640" height="52" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="360" y="330" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#92400e">ACR: THE UNLOCK</text>
+  <text x="360" y="348" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#3a3a3a">ACR (Automatic Content Recognition) is the passive signal that tells you what someone actually watched — not just what ad was served.</text>
+  <text x="360" y="360" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">That distinction is what makes CTV measurement honest vs. directional.</text>
+</svg>
