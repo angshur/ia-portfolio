@@ -1,0 +1,53 @@
+<svg viewBox="0 0 720 380" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Hightouch — Evolution from Reverse ETL to Composable CDP to AI Decisioning</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2 2L8 5L2 8" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <rect width="720" height="380" fill="#fafaf8"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#0f0f0f">Hightouch — Repositioning in Three Acts</text>
+  <text x="360" y="48" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b7280">2018: Reverse ETL tool → 2022: Composable CDP pioneer → 2025: AI Decisioning platform</text>
+
+  <!-- Act 1 -->
+  <rect x="40" y="76" width="185" height="120" rx="8" fill="#f5f4f0" stroke="#d9d8d4" stroke-width="1.5"/>
+  <text x="133" y="98" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#6b7280">2018–2021</text>
+  <text x="133" y="116" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#0f0f0f">Reverse ETL</text>
+  <text x="58" y="136" font-family="system-ui,sans-serif" font-size="10" fill="#3a3a3a">Problem: warehouse had</text>
+  <text x="58" y="152" font-family="system-ui,sans-serif" font-size="10" fill="#3a3a3a">data that tools needed</text>
+  <text x="58" y="168" font-family="system-ui,sans-serif" font-size="10" fill="#3a3a3a">Solution: sync SQL tables</text>
+  <text x="58" y="184" font-family="system-ui,sans-serif" font-size="10" fill="#3a3a3a">to CRM/ads destinations</text>
+
+  <line x1="225" y1="136" x2="263" y2="136" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Act 2 -->
+  <rect x="263" y="76" width="185" height="120" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="356" y="98" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#2563eb">2022–2024</text>
+  <text x="356" y="116" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#1e40af">Composable CDP</text>
+  <text x="281" y="136" font-family="system-ui,sans-serif" font-size="10" fill="#1e40af">Coined the term "composable"</text>
+  <text x="281" y="152" font-family="system-ui,sans-serif" font-size="10" fill="#1e40af">Segment audiences in dbt</text>
+  <text x="281" y="168" font-family="system-ui,sans-serif" font-size="10" fill="#1e40af">Warehouse = profile store</text>
+  <text x="281" y="184" font-family="system-ui,sans-serif" font-size="10" fill="#1e40af">No vendor lock-in on data</text>
+
+  <line x1="448" y1="136" x2="487" y2="136" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Act 3 -->
+  <rect x="487" y="76" width="193" height="120" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+  <text x="584" y="98" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#059669">2025+</text>
+  <text x="584" y="116" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#065f46">AI Decisioning</text>
+  <text x="504" y="136" font-family="system-ui,sans-serif" font-size="10" fill="#065f46">Agent-driven personalization</text>
+  <text x="504" y="152" font-family="system-ui,sans-serif" font-size="10" fill="#065f46">Journey automation via AI</text>
+  <text x="504" y="168" font-family="system-ui,sans-serif" font-size="10" fill="#065f46">Next-best-action at scale</text>
+  <text x="504" y="184" font-family="system-ui,sans-serif" font-size="10" fill="#065f46">Warehouse stays the spine</text>
+
+  <!-- The strategic logic -->
+  <rect x="40" y="228" width="640" height="64" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="360" y="250" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#92400e">THE STRATEGIC LOGIC</text>
+  <text x="360" y="268" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#3a3a3a">Each repositioning expanded the TAM without abandoning the core: sync warehouse data to action systems.</text>
+  <text x="360" y="284" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">Reverse ETL was a feature. Composable CDP was a category. AI Decisioning is a platform wedge into marketing automation.</text>
+
+  <!-- Snowflake angle -->
+  <rect x="40" y="314" width="640" height="48" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
+  <text x="360" y="334" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#5b21b6">SNOWFLAKE NATIVE APP ANGLE</text>
+  <text x="360" y="352" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#3a3a3a">Hightouch + Snowflake Native Apps: run sync logic inside the customer's Snowflake account — data never leaves. That's the Marketplace pitch.</text>
+</svg>

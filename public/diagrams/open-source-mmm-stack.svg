@@ -1,0 +1,47 @@
+<svg viewBox="0 0 720 400" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Open-Source MMM Stack — Meta Robyn vs. Google Meridian vs. PyMC</title>
+  <rect width="720" height="400" fill="#fafaf8"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#0f0f0f">Open-Source MMM Stack Comparison</text>
+  <text x="360" y="48" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b7280">Meta Robyn · Google Meridian · PyMC-Marketing · all open-source · 2023–2025 wave</text>
+
+  <!-- Robyn -->
+  <rect x="40" y="72" width="190" height="140" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="135" y="97" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1e40af">Meta Robyn</text>
+  <text x="135" y="113" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#2563eb">Released 2021 · R / Python</text>
+  <text x="60" y="131" font-family="system-ui,sans-serif" font-size="10" fill="#1e40af">· Ridge regression + Nevergrad</text>
+  <text x="60" y="147" font-family="system-ui,sans-serif" font-size="10" fill="#1e40af">· Adstock + saturation curves</text>
+  <text x="60" y="163" font-family="system-ui,sans-serif" font-size="10" fill="#1e40af">· Multi-objective optimization</text>
+  <text x="60" y="179" font-family="system-ui,sans-serif" font-size="10" fill="#1e40af">· Budget allocator built-in</text>
+  <text x="60" y="195" font-family="system-ui,sans-serif" font-size="10" fill="#6b7280">Best for: Meta-heavy advertisers</text>
+
+  <!-- Meridian -->
+  <rect x="265" y="72" width="190" height="140" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+  <text x="360" y="97" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#065f46">Google Meridian</text>
+  <text x="360" y="113" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#059669">Released 2024 · Python</text>
+  <text x="285" y="131" font-family="system-ui,sans-serif" font-size="10" fill="#065f46">· Bayesian hierarchical model</text>
+  <text x="285" y="147" font-family="system-ui,sans-serif" font-size="10" fill="#065f46">· Stan / JAX backend (fast)</text>
+  <text x="285" y="163" font-family="system-ui,sans-serif" font-size="10" fill="#065f46">· Geo + national modeling</text>
+  <text x="285" y="179" font-family="system-ui,sans-serif" font-size="10" fill="#065f46">· Google Ads data integration</text>
+  <text x="285" y="195" font-family="system-ui,sans-serif" font-size="10" fill="#6b7280">Best for: Google-heavy advertisers</text>
+
+  <!-- PyMC -->
+  <rect x="490" y="72" width="190" height="140" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="585" y="97" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#5b21b6">PyMC-Marketing</text>
+  <text x="585" y="113" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#7c3aed">Community · Python / PyMC</text>
+  <text x="510" y="131" font-family="system-ui,sans-serif" font-size="10" fill="#5b21b6">· Full Bayesian inference</text>
+  <text x="510" y="147" font-family="system-ui,sans-serif" font-size="10" fill="#5b21b6">· Most flexible / customizable</text>
+  <text x="510" y="163" font-family="system-ui,sans-serif" font-size="10" fill="#5b21b6">· Steeper learning curve</text>
+  <text x="510" y="179" font-family="system-ui,sans-serif" font-size="10" fill="#5b21b6">· No vendor dependency</text>
+  <text x="510" y="195" font-family="system-ui,sans-serif" font-size="10" fill="#6b7280">Best for: data science teams</text>
+
+  <!-- Common inputs -->
+  <rect x="40" y="240" width="640" height="52" rx="8" fill="#f5f4f0" stroke="#e5e4e0" stroke-width="1"/>
+  <text x="360" y="260" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#6b7280">SHARED INPUTS (all three require the same data)</text>
+  <text x="360" y="278" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#3a3a3a">Revenue/KPI time series · Spend by channel · Impressions · Organic signals (search, direct) · External factors (price, seasonality)</text>
+
+  <!-- Snowflake layer -->
+  <rect x="40" y="316" width="640" height="60" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="360" y="338" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#92400e">WHERE SNOWFLAKE FITS</text>
+  <text x="360" y="356" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#3a3a3a">All three tools run locally or in notebooks — the warehouse is the data preparation layer.</text>
+  <text x="360" y="370" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">Snowflake → dbt transforms → feature extraction → Python → Robyn / Meridian / PyMC → results back to Snowflake</text>
+</svg>

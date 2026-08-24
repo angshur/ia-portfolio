@@ -1,0 +1,53 @@
+<svg viewBox="0 0 720 380" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>The MMM Renaissance — From Legacy to Open-Source Bayesian</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2 2L8 5L2 8" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <rect width="720" height="380" fill="#fafaf8"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#0f0f0f">The MMM Renaissance</text>
+  <text x="360" y="48" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b7280">Legacy proprietary → cookie deprecation catalyst → open-source Bayesian wave 2023–2025</text>
+
+  <!-- Timeline: Era 1 -->
+  <rect x="40" y="80" width="175" height="100" rx="8" fill="#f5f4f0" stroke="#d9d8d4" stroke-width="1"/>
+  <text x="128" y="102" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#6b7280">Pre-2010</text>
+  <text x="128" y="118" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f0f0f">Legacy MMM</text>
+  <text x="58" y="136" font-family="system-ui,sans-serif" font-size="10" fill="#3a3a3a">· Nielsen / IRI proprietary</text>
+  <text x="58" y="152" font-family="system-ui,sans-serif" font-size="10" fill="#3a3a3a">· OLS regression on TV spend</text>
+  <text x="58" y="168" font-family="system-ui,sans-serif" font-size="10" fill="#3a3a3a">· Black box outputs</text>
+
+  <!-- Arrow 1 -->
+  <line x1="215" y1="130" x2="255" y2="130" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Era 2 -->
+  <rect x="255" y="80" width="175" height="100" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1"/>
+  <text x="343" y="102" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#dc2626">2010–2022</text>
+  <text x="343" y="118" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f0f0f">MTA + Cookies</text>
+  <text x="273" y="136" font-family="system-ui,sans-serif" font-size="10" fill="#7f1d1d">· Multi-touch attribution rose</text>
+  <text x="273" y="152" font-family="system-ui,sans-serif" font-size="10" fill="#7f1d1d">· 3P cookies enabled tracking</text>
+  <text x="273" y="168" font-family="system-ui,sans-serif" font-size="10" fill="#7f1d1d">· MMM fell out of fashion</text>
+
+  <!-- Arrow 2 -->
+  <line x1="430" y1="130" x2="470" y2="130" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Era 3 -->
+  <rect x="470" y="80" width="210" height="100" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+  <text x="575" y="102" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#059669">2023–2025</text>
+  <text x="575" y="118" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#065f46">MMM Renaissance</text>
+  <text x="488" y="136" font-family="system-ui,sans-serif" font-size="10" fill="#065f46">· Cookie deprecation killed MTA</text>
+  <text x="488" y="152" font-family="system-ui,sans-serif" font-size="10" fill="#065f46">· Robyn / Meridian go open-source</text>
+  <text x="488" y="168" font-family="system-ui,sans-serif" font-size="10" fill="#065f46">· Bayesian uncertainty quantified</text>
+
+  <!-- The catalyst box -->
+  <rect x="40" y="210" width="640" height="60" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="360" y="232" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#92400e">THE CATALYST: PRIVACY + WALLED GARDENS</text>
+  <text x="360" y="250" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#3a3a3a">iOS 14.5 ATT (2021) + Chrome 3P cookie deprecation (2024) made person-level MTA unreliable.</text>
+  <text x="360" y="264" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">Brands couldn't prove incrementality across channels — MMM returned as the only holdout-safe alternative.</text>
+
+  <!-- Why Bayesian wins -->
+  <rect x="40" y="298" width="640" height="60" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
+  <text x="360" y="318" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#5b21b6">WHY BAYESIAN &gt; OLS FOR MODERN MMM</text>
+  <text x="360" y="336" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#3a3a3a">OLS gives a point estimate: "TV drove $2.1M." Bayesian gives a distribution: "TV drove $1.8–2.5M with 90% confidence."</text>
+  <text x="360" y="350" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#7c3aed">That uncertainty range is the decision-quality signal executives actually need for budget allocation.</text>
+</svg>

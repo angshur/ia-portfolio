@@ -1,0 +1,77 @@
+<svg viewBox="0 0 720 360" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Composable CDP Architecture — Warehouse-Native Customer Data Platform</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2 2L8 5L2 8" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <rect width="720" height="360" fill="#fafaf8"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#0f0f0f">Composable CDP — Warehouse-Native Architecture</text>
+  <text x="360" y="48" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b7280">ELT → Snowflake/BigQuery → dbt → Reverse ETL → Destinations · Hightouch / Census model</text>
+
+  <!-- Sources -->
+  <rect x="20" y="80" width="100" height="42" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="70" y="98" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#1e40af">App Events</text>
+  <text x="70" y="114" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#2563eb">Segment / Rudder</text>
+
+  <rect x="20" y="134" width="100" height="42" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="70" y="152" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#1e40af">CRM / Sales</text>
+  <text x="70" y="168" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#2563eb">Salesforce / HubSpot</text>
+
+  <rect x="20" y="188" width="100" height="42" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="70" y="206" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#1e40af">Ads Platforms</text>
+  <text x="70" y="222" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#2563eb">Meta / Google</text>
+
+  <rect x="20" y="242" width="100" height="42" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="70" y="260" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#1e40af">Transactions</text>
+  <text x="70" y="276" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#2563eb">Orders / payments</text>
+
+  <!-- Arrows to ELT -->
+  <line x1="120" y1="101" x2="158" y2="166" stroke="#6b7280" stroke-width="1" marker-end="url(#arr)"/>
+  <line x1="120" y1="155" x2="158" y2="175" stroke="#6b7280" stroke-width="1" marker-end="url(#arr)"/>
+  <line x1="120" y1="209" x2="158" y2="196" stroke="#6b7280" stroke-width="1" marker-end="url(#arr)"/>
+  <line x1="120" y1="263" x2="158" y2="206" stroke="#6b7280" stroke-width="1" marker-end="url(#arr)"/>
+
+  <!-- ELT / Fivetran -->
+  <rect x="158" y="144" width="100" height="64" rx="8" fill="#f5f4f0" stroke="#d9d8d4" stroke-width="1"/>
+  <text x="208" y="165" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#0f0f0f">ELT Layer</text>
+  <text x="208" y="181" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#6b7280">Fivetran / Airbyte</text>
+  <text x="208" y="197" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#6b7280">Raw load, no transform</text>
+
+  <line x1="258" y1="176" x2="296" y2="176" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Warehouse -->
+  <rect x="296" y="120" width="120" height="112" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="356" y="148" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#92400e">Warehouse</text>
+  <text x="356" y="164" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">Snowflake / BigQuery</text>
+  <text x="356" y="180" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">Raw → curated</text>
+  <text x="356" y="196" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">Identity resolution</text>
+  <text x="356" y="212" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#92400e" font-weight="600">Single source of truth</text>
+
+  <line x1="416" y1="176" x2="454" y2="176" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- dbt -->
+  <rect x="454" y="144" width="100" height="64" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="504" y="165" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#5b21b6">dbt Models</text>
+  <text x="504" y="181" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#7c3aed">Segment definitions</text>
+  <text x="504" y="197" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#7c3aed">Audience SQL → tables</text>
+
+  <line x1="554" y1="176" x2="590" y2="176" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Reverse ETL -->
+  <rect x="590" y="144" width="110" height="64" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+  <text x="645" y="162" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#065f46">Reverse ETL</text>
+  <text x="645" y="178" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#047857">Hightouch / Census</text>
+  <text x="645" y="194" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#047857">Sync to destinations</text>
+
+  <!-- Destinations -->
+  <rect x="590" y="236" width="110" height="32" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="645" y="256" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#1e40af">Braze · Salesforce · Meta</text>
+
+  <line x1="645" y1="208" x2="645" y2="236" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Traditional CDP comparison -->
+  <rect x="20" y="316" width="680" height="32" rx="8" fill="#fee2e2" stroke="#fca5a5" stroke-width="1"/>
+  <text x="360" y="332" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#dc2626">TRADITIONAL CDP (Segment / mParticle): </text>
+  <text x="360" y="344" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#7f1d1d">Vendor owns your data, your model, and your compute. Composable: you own all three — vendor just syncs.</text>
+</svg>

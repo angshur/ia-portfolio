@@ -1,0 +1,43 @@
+<svg viewBox="0 0 720 380" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Geo-Based Holdout Experiments — Incrementality &amp; iROAS Measurement</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2 2L8 5L2 8" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <rect width="720" height="380" fill="#fafaf8"/>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#0f0f0f">Geo-Based Holdout Experiments</text>
+  <text x="360" y="48" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b7280">Incrementality measurement · iROAS · holdout vs. treatment DMAs · GeoX / Match Market</text>
+
+  <!-- Treatment regions -->
+  <rect x="40" y="76" width="280" height="100" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+  <text x="180" y="100" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#065f46">Treatment Regions (DMAs)</text>
+  <text x="60" y="120" font-family="system-ui,sans-serif" font-size="10" fill="#065f46">· See the ad campaign as normal</text>
+  <text x="60" y="136" font-family="system-ui,sans-serif" font-size="10" fill="#065f46">· Full ad exposure at normal frequency</text>
+  <text x="60" y="152" font-family="system-ui,sans-serif" font-size="10" fill="#065f46">· Matched to control on demographics</text>
+  <text x="60" y="168" font-family="system-ui,sans-serif" font-size="10" fill="#6b7280" font-style="italic">e.g., Chicago, LA, Houston</text>
+
+  <!-- Holdout regions -->
+  <rect x="400" y="76" width="280" height="100" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="540" y="100" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#dc2626">Holdout Regions (DMAs)</text>
+  <text x="420" y="120" font-family="system-ui,sans-serif" font-size="10" fill="#7f1d1d">· Ad suppressed (0 impressions)</text>
+  <text x="420" y="136" font-family="system-ui,sans-serif" font-size="10" fill="#7f1d1d">· Matched on historical sales trends</text>
+  <text x="420" y="152" font-family="system-ui,sans-serif" font-size="10" fill="#7f1d1d">· Same seasonality, same products</text>
+  <text x="420" y="168" font-family="system-ui,sans-serif" font-size="10" fill="#9a9a9a" font-style="italic">e.g., Denver, Phoenix, Portland</text>
+
+  <!-- VS -->
+  <text x="360" y="138" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="700" fill="#6b7280">vs.</text>
+
+  <!-- iROAS calculation -->
+  <rect x="40" y="210" width="640" height="72" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="360" y="232" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#5b21b6">iROAS CALCULATION</text>
+  <text x="360" y="252" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#3a3a3a">iROAS = (Revenue in treatment − Revenue in holdout) ÷ Ad spend in treatment</text>
+  <text x="360" y="270" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#7c3aed">This is incremental ROAS — revenue that wouldn't have happened without the ad, not just correlated revenue.</text>
+  <text x="360" y="278" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#7c3aed" font-style="italic">Platform-reported ROAS (last-click) is always higher. iROAS is the honest number.</text>
+
+  <!-- Why geo, not user -->
+  <rect x="40" y="300" width="640" height="60" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="360" y="320" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#92400e">WHY GEOGRAPHY, NOT USERS?</text>
+  <text x="360" y="338" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#3a3a3a">User-level holdouts leak: a suppressed user still sees ads on other devices, in-store, from friends.</text>
+  <text x="360" y="354" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">Geographic regions have natural boundaries — people in Denver see Denver TV, browse Denver IPs. No leakage.</text>
+</svg>
